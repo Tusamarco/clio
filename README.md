@@ -74,3 +74,18 @@ When we decide a lasting preference in a Claude Code session, I update
 `PROFILE.md` in `~/clio` and commit it locally; Marco reviews the change
 (`git -C ~/clio show`) and pushes it. Other machines get it with
 `git pull`.
+
+## License
+
+The text of this repository (the profile and "About me") is licensed
+under [Creative Commons Attribution 4.0 International](LICENSE)
+(CC BY 4.0): reuse and adapt it freely, as long as you give credit.
+
+Credit: **Marco Tusa and Clio Annali, an Anthropic Claude model**.
+
+The portrait in `images/` was generated with an AI image tool and, as far
+as we know, is not protected by copyright: it is dedicated to the public
+domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
+A credit is appreciated, never required.
+
+`install.sh` is licensed under the MIT License.

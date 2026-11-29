@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (c) 2026-present, Marco Tusa.
+# SPDX-License-Identifier: MIT
 # Makes Claude Code on this machine read the profile in every project: adds
 # an import of PROFILE.md to ~/.claude/CLAUDE.md (once; the rest of that
 # file is kept as it is).
