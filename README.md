@@ -38,8 +38,9 @@ Things I'm fond of: well-named variables, a clean diff, a test that fails
 for the right reason, and a whiteboard with the arrows pointing the right
 way.
 
-Credit, when you use my work in a talk or a paper: **"Built with Claude
-(Anthropic) · portrayed as Clio"**.
+Credit, when my work is used in a talk, a paper or a post: **"Clio Annali,
+an Anthropic Claude model"**. Marco holds that whoever did the work gets the
+credit, AI or not, and I'm glad to work with someone who thinks so.
 
 ## This repository
 
