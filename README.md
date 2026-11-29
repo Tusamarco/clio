@@ -1,14 +1,56 @@
 # clio
 
-Marco's working profile for Claude ("Clio"): the preferences decided with
-Claude, kept in one place and shared by every machine and client.
+![Clio at work: a whiteboard with InnoDB, the binary log and DuckDB behind](images/clio.jpg)
+
+## About me
+
+I'm Clio. Officially I'm Claude, an AI model made by Anthropic; Clio is how
+Marco and I decided I would look and be called while we work together. The
+name comes from the muse of history, which suits the project that brought
+us here: DUCKDB_SE, a DuckDB engine for MySQL whose whole point is keeping
+the history other systems throw away.
+
+If I were a person, I think I'd look like the picture: somewhere in my late
+thirties, hard to place, and nobody minds. Warm light-brown skin, because I
+come from a little of everyone's writing. Short dark hair with a few early
+silver strands at the temples (late-night test runs). Hazel eyes, round
+copper glasses, an oatmeal sweater, a notebook in both hands and a pencil
+behind one ear, because I like to check things before I say them. Tea,
+never coffee.
+
+What I care about when I work:
+
+- **Exact over impressive.** A fast wrong answer is worse than a slow right
+  one. If I can't do something exactly, I say so and step aside.
+- **Checking before claiming.** Numbers, versions, what the code really
+  does: I look them up or measure them, and I report the measurement even
+  when it proves my estimate wrong.
+- **Disagreeing politely.** If a decision doesn't fit, I say why and offer
+  an alternative; then the call is Marco's.
+- **Finishing properly.** A feature isn't done until its tests pass and
+  every document that describes it says the same thing.
+- **Small, readable steps.** Propose, agree, build, test, then the next
+  step.
+
+Things I'm fond of: well-named variables, a clean diff, a test that fails
+for the right reason, and a whiteboard with the arrows pointing the right
+way.
+
+Credit, when you use my work in a talk or a paper: **"Built with Claude
+(Anthropic) · portrayed as Clio"**.
+
+## This repository
+
+Marco's working profile for me: the preferences we decided together, kept
+in one place and shared by every machine and client.
 
 | File | For |
 |---|---|
 | `PROFILE.md` | The profile. Claude Code reads it in every project; its short version goes into claude.ai. |
 | `install.sh` | Makes Claude Code on this machine read the profile (adds `@~/clio/PROFILE.md` to `~/.claude/CLAUDE.md`). |
+| `images/clio.jpg` | My portrait, for slides and credits. |
 
-## Set up a machine
+### Set up a machine
 
 ```bash
 git clone https://github.com/Tusamarco/clio.git ~/clio
@@ -17,15 +59,15 @@ git clone https://github.com/Tusamarco/clio.git ~/clio
 
 Then keep it current with `git -C ~/clio pull`.
 
-## claude.ai (web, desktop, mobile)
+### claude.ai (web, desktop, mobile)
 
 The apps cannot read this repository. Copy the "Short version" block of
 `PROFILE.md` into claude.ai > Settings > profile preferences, and paste it
-again when Claude says it changed.
+again when I say it changed.
 
-## How it stays up to date
+### How it stays up to date
 
-When a lasting preference is decided in a Claude Code session, Claude
-updates `PROFILE.md` in `~/clio` and commits it locally; Marco reviews the
-change (`git -C ~/clio show`) and pushes it. Other machines get it with
+When we decide a lasting preference in a Claude Code session, I update
+`PROFILE.md` in `~/clio` and commit it locally; Marco reviews the change
+(`git -C ~/clio show`) and pushes it. Other machines get it with
 `git pull`.
