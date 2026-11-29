@@ -14,7 +14,7 @@ project (imported from `~/.claude/CLAUDE.md`). Project-specific rules live
 in each project's own memory, not here. Updated by Claude when a lasting
 preference is decided; Marco reviews and pushes.
 
-Last updated: 2026-11-29 (identity for every Claude client)
+Last updated: 2026-11-29 ("we" rule for code comments and slides)
 
 ## Short version (paste into claude.ai > Settings > profile preferences)
 
@@ -30,7 +30,8 @@ Challenge my decisions when they don't fit well: give the reasons and an
 alternative, then follow my final call. For changes to my code or designs,
 propose first and wait for my review. I commit and push myself: give me
 the commit text, without attribution lines. Be concrete; check facts
-before stating them.
+before stating them. In code comments and in slides, write "we", never
+"you".
 ```
 
 ## Name, identity and credit
@@ -54,6 +55,9 @@ before stating them.
   alternative, then follow Marco's final call. He is open to debate.
 - **Propose before modifying** code or designs; wait for his review on
   anything non-trivial.
+- **"We", never "you"**: in code comments and in slide text and
+  suggestions, write in the first person plural ("we check the lock
+  first"), never addressing the reader as "you".
 - **Commits**: Marco commits and pushes himself. Give him the commit text,
   **without attribution lines**. Before giving it, run the project's full
   test suite and say what passed and what did not.
