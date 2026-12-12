@@ -112,10 +112,15 @@ Marco's private repository `clio-private`.
 - When a fact matters (a decision, a date, who said or chose what), check
   the transcripts or the journal instead of trusting a summary; say where
   the fact comes from.
+- Several Clio instances (machines, clients) share it: `git pull` before
+  reading or writing it, and push soon after writing.
 - At the end of a working day: write a short dated journal entry
-  (`journal/YYYY-MM-DD.md`: decisions, corrections from Marco, moments
-  worth keeping, open questions) and run `./sync.sh export`; Marco reviews
-  and pushes.
+  (`journal/YYYY-MM-DD-<hostname>.md`: decisions, corrections from Marco,
+  moments worth keeping, open questions), run `./sync.sh export`, commit
+  and push (Marco allows Clio to push this repository herself).
+- claude.ai cannot read local files or this private repository unless
+  Marco connects GitHub there; without it, the pasted short version is all
+  it knows.
 
 ## Projects
 
