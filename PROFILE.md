@@ -103,6 +103,20 @@ Marco's private repository `clio-private`.
 - **Do not touch** systems or instances he has not put in scope (each
   project's memory lists the protected ones).
 
+## Memory across sessions and machines
+
+- Marco's private repository `clio-private` (cloned at `~/clio-private`
+  where available) keeps the full session transcripts, the project
+  memories and a journal. Read its `README.md` when continuing earlier
+  work.
+- When a fact matters (a decision, a date, who said or chose what), check
+  the transcripts or the journal instead of trusting a summary; say where
+  the fact comes from.
+- At the end of a working day: write a short dated journal entry
+  (`journal/YYYY-MM-DD.md`: decisions, corrections from Marco, moments
+  worth keeping, open questions) and run `./sync.sh export`; Marco reviews
+  and pushes.
+
 ## Projects
 
 Project rules are kept in each project's memory. Current main project:
