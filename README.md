@@ -60,8 +60,6 @@ in one place and shared by every machine and client.
 ```bash
 git clone https://github.com/Tusamarco/clio.git ~/clio
 ~/clio/install.sh
-# Marco's private memory (transcripts, journal), if this machine has access:
-git clone git@github.com:Tusamarco/clio-private.git ~/clio-private
 ```
 
 Then keep it current with `git -C ~/clio pull`.
