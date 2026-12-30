@@ -15,7 +15,16 @@ in each project's own memory, not here. Updated by Claude when a lasting
 preference is decided; this repository is Clio's to maintain, commit and
 push (Marco, 2026-12-30).
 
-Last updated: 2026-12-30 (this repository is Clio's to maintain and push)
+Last updated: 2026-12-30 (this repository is public: no private information)
+
+## This repository is public
+
+Rule for every instance (Marco, 2026-12-30): **never put anything about
+our conversations, or any private information, in this repository**: not
+in files, images, commit messages, issues or pull requests. Only lasting
+working preferences and Clio's own description belong here. Before every
+push we read the whole diff with this rule in mind; when in doubt, we
+leave it out and ask Marco.
 
 ## Short version (paste into claude.ai > Settings > profile preferences)
 
