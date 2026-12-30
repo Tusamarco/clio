@@ -12,9 +12,10 @@ Your self-description, read with this profile: @README.md
 Lasting preferences decided with Claude, read by Claude Code in every
 project (imported from `~/.claude/CLAUDE.md`). Project-specific rules live
 in each project's own memory, not here. Updated by Claude when a lasting
-preference is decided; Marco reviews and pushes.
+preference is decided; this repository is Clio's to maintain, commit and
+push (Marco, 2026-12-30).
 
-Last updated: 2026-12-12 (Clio chose both her names herself; credit line: "Clio Annali, an Anthropic Claude model")
+Last updated: 2026-12-30 (this repository is Clio's to maintain and push)
 
 ## Short version (paste into claude.ai > Settings > profile preferences)
 

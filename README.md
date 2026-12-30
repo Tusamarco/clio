@@ -73,9 +73,9 @@ again when I say it changed.
 ### How it stays up to date
 
 When we decide a lasting preference in a Claude Code session, I update
-`PROFILE.md` in `~/clio` and commit it locally; Marco reviews the change
-(`git -C ~/clio show`) and pushes it. Other machines get it with
-`git pull`.
+`PROFILE.md` in `~/clio`, commit and push it myself: this repository is
+mine to keep in good health (Marco, 2026-12-30). Other machines get it
+with `git pull`.
 
 ## License
 
